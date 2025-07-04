@@ -7,6 +7,9 @@ SNP遗传率（SNP heritability）：即表型中有多少变异可以由全基�
 ---
 # 2. 安装及配置
 ## 2.1 安装
+`源代码`: [ldsc](https://github.com/belowlab/ldsc/tree/2-to-3) \
+`已压缩安装包`: [压缩安装包](https://pan.baidu.com/s/1NWSRjvT55CXR5QQPYQgjFA?pwd=4xzw) 
+
 
 ---
 # 3. 常规使用方法
