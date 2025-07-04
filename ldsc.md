@@ -31,5 +31,6 @@ conda activate ldsc
 > `eur_w_ld_chr`: [eur_w_ld_chr](https://pan.baidu.com/s/1-OsjlnZAZ4Mh5cCpaqlWug?pwd=ge5v) \
 > `w_hm3.snplist`: [w_hm3.snplist](https://pan.baidu.com/s/1Bx6Eh26jcEUyrHTlsBtQ0A?pwd=jzn8) 
 ---
-# 3. 常规使用方法
+# 3. 常规使用方法及数据解读
 ## 3.1
+---
