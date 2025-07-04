@@ -1,13 +1,27 @@
-Welcome to the clean_gwas wiki!
+## 📂 Source Code
 
-### All source code can be found in the GitHub repository
+All source code is available in the [[GitHub repository](https://github.com/Locco2011/clean_gwas/wiki/Home/_edit#)].
 
-### Using AI to write scripts for fast operation
+## 🤖 AI-Assisted Scripting
 
-### Each method comes with a source file address, installation, configuration, and running process
+AI is used to help generate scripts for faster and more efficient operations.
 
-### Infringement must be deleted
+## 🛠️ Usage Instructions
 
-### Welcome to contact me for further communication and learning about genomics related knowledge and content 
+Each method in this project includes:
 
-### Contact information : chenguanglei2011@yeah.net
+* Source file location
+* Installation steps
+* Configuration guidelines
+* Instructions for running the scripts
+
+## ⚠️ Notice
+
+If any content in this repository infringes upon your rights, please contact me, and it will be promptly removed.
+
+## 💬 Contact
+
+I welcome further communication and knowledge exchange, especially on topics related to genomics.
+
+**Email:** [[chenguanglei2011@yeah.net](mailto:chenguanglei2011@yeah.net)]
+
