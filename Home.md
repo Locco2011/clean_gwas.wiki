@@ -1,27 +1,30 @@
-## 📂 Source Code
+---
 
-All source code is available in the [[GitHub repository](https://github.com/Locco2011/clean_gwas/wiki/Home/_edit#)].
+## 📂 源代码
 
-## 🤖 AI-Assisted Scripting
+所有源代码均已上传至 [[GitHub 仓库](https://github.com/Locco2011/clean_gwas/wiki/Home/_edit#)]。
 
-AI is used to help generate scripts for faster and more efficient operations.
+## 🤖 AI 辅助脚本编写
 
-## 🛠️ Usage Instructions
+本项目利用 AI 辅助编写脚本，以实现更快速、高效的操作。
 
-Each method in this project includes:
+## 🛠️ 使用说明
 
-* Source file location
-* Installation steps
-* Configuration guidelines
-* Instructions for running the scripts
+项目中的每个方法均包含以下内容：
 
-## ⚠️ Notice
+* 源文件地址
+* 安装步骤
+* 配置说明
+* 运行流程
 
-If any content in this repository infringes upon your rights, please contact me, and it will be promptly removed.
+## ⚠️ 版权声明
 
-## 💬 Contact
+如本仓库内容涉及侵权，请及时与我联系，我将第一时间予以删除。
 
-I welcome further communication and knowledge exchange, especially on topics related to genomics.
+## 💬 联系方式
 
-**Email:** [[chenguanglei2011@yeah.net](mailto:chenguanglei2011@yeah.net)]
+欢迎与我进一步交流，共同探讨基因组学相关的知识与内容。
 
+**邮箱**：[[chenguanglei2011@yeah.net](mailto:chenguanglei2011@yeah.net)]
+
+---
