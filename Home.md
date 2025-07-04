@@ -8,4 +8,6 @@ Welcome to the clean_gwas wiki!
 
 ### Infringement must be deleted
 
-### Welcome to contact me for further communication and learning about genomics related knowledge and content. Contact information : chenguanglei2011@yeah.net
+### Welcome to contact me for further communication and learning about genomics related knowledge and content 
+
+### Contact information : chenguanglei2011@yeah.net
