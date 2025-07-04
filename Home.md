@@ -2,7 +2,7 @@
 
 ## 📂 代码及脚本
 
-所有代码及脚本均已上传至 [[GitHub 仓库](https://github.com/Locco2011/clean_gwas/wiki/Home/_edit#)]。
+所有代码及脚本均已上传至[[clean_gwas](https://github.com/Locco2011/clean_gwas/wiki/Home/_edit#)]。
 
 ## 🤖 AI 辅助脚本编写
 
