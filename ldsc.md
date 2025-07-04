@@ -1,1 +1,11 @@
+---
+### 1. 概念 
+LDSC 是 “Linkage Disequilibrium Score Regression” 的缩写，是一种遗传统计方法，最初由 Bulik-Sullivan 等人（2015）提出，用于从 GWAS（全基因组关联研究）总结统计数据中估计： \
+SNP遗传率（SNP heritability）：即表型中有多少变异可以由全基因组的 SNPs 解释。 \
+遗传相关性（genetic correlation）：衡量两种性状是否共享遗传基础。
 
+---
+### 2. 安装及配置
+
+---
+### 3. 常规使用方法
