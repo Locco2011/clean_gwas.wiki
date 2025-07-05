@@ -58,7 +58,7 @@ conda activate ldsc
 ---
 # 3 常规使用方法及数据解读
 
-## 3.1 ldsc文件标准格式（STEP1.sh）
+## 3.1 ldsc文件标准格式.sumstats.gz（STEP1.sh）
 
 **请使用hg37的GWAS，如果为hg38的gwas，请先转化为hg37**
 
@@ -109,7 +109,7 @@ sudo chmod +x STEP3.sh
 ./STEP3.sh
 ```
 
-## 3.4 循环处理.txt为LDSC标准格式文件（STEP4.sh）
+## 3.4 循环处理.txt为LDSC标准格式文件.sumstats.gz（STEP4.sh）
 
 ```bash
 # mkdir raw
