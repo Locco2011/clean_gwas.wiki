@@ -130,10 +130,10 @@ sudo chmod +x STEP4.sh
 
 ```bash
 # mkdir h2
-# LDSC_PY_PATH="/home/cgl/ldsc/ldsc.py"                             
-# REF_LD_PATH="/home/cgl/ldsc/eur_w_ld_chr/"                       
-# INPUT_DIR="/home/cgl/ldsc/format_ldsc"                           
-# MAIN_OUTPUT_DIR="/home/cgl/ldsc/h2"    
+# LDSC_PY_PATH="/path/to/your/ldsc/ldsc.py"            
+# REF_LD_PATH="/path/to/your/ldsc/eur_w_ld_chr/"      
+# INPUT_DIR="./format_ldsc"                           
+# MAIN_OUTPUT_DIR="./h2"   
 sudo apt-get update
 sudo apt-get install parallel
 sudo nano STEP5.sh
