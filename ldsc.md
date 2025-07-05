@@ -138,7 +138,7 @@ sudo apt-get update
 sudo apt-get install parallel
 sudo nano STEP5.sh
 sudo chmod +x STEP5.sh
-./STEP4.sh
+./STEP5.sh
 ```
 
 ---
