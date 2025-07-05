@@ -108,4 +108,19 @@ sudo nano STEP3.sh
 sudo chmod +x STEP3.sh
 ./STEP3.sh
 ```
+
+## 3.4 循环处理.txt为LDSC标准格式文件（STEP4.sh）
+
+```bash
+# mkdir raw
+# mkdir format_ldsc
+# 将.txt文件放入./raw
+# PY_SCRIPT_PATH="/path/to/your/ldsc/munge_sumstats.py"
+# SNP_LIST_PATH="/path/to/your/ldsc/eur_w_ld_chr/w_hm3.snplist"
+# RAW_DATA_DIR="./raw"
+# OUTPUT_DIR="./format_ldsc"
+sudo nano STEP4.sh
+sudo chmod +x STEP4.sh
+./STEP4.sh
+```
 ---
