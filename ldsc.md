@@ -42,6 +42,7 @@ SNP遗传率（SNP heritability）：即表型中有多少变异可以由全基�
 
 ```bash
 unzip ldsc.zip
+sudo rm -rf ldsc.zip
 cd 
 mv -f ~/ldsc/ .
 cd ldsc
