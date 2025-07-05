@@ -60,7 +60,7 @@ conda activate ldsc
 
 ## 3.1 ldsc文件标准格式（STEP1.sh）
 
-**请使用hg37的GWAS，如果为hg38的gwas，请先转化**
+**请使用hg37的GWAS，如果为hg38的gwas，请先转化为hg37**
 
 ```bash
 # 数据已通过clean预处理为标准格式
