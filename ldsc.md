@@ -58,5 +58,54 @@ conda activate ldsc
 ---
 # 3 常规使用方法及数据解读
 
-## 3.1
+## 3.1 ldsc文件标准格式（STEP1.sh）
+
+**请使用hg37的GWAS，如果为hg38的gwas，请先转化**
+
+```bash
+# 数据已通过clean预处理为标准格式
+python munge_sumstats.py \
+--sumstats ABCD.txt \
+--N-col N \
+--out ABCD \
+--merge-alleles w_hm3.snplist
+```
+
+```bash
+sudo nano STEP1.sh
+sudo chmod +x STEP1.sh
+./STEP1.sh
+```
+
+## 3.2 Heritability and the LD Score Regression Intercept（STEP2.sh）
+
+```bash
+python ldsc.py \
+--h2 ABCD.sumstats.gz \
+--ref-ld-chr eur_w_ld_chr/ \
+--w-ld-chr eur_w_ld_chr/ \
+--out ABCD_h2
+```
+
+```bash
+sudo nano STEP2.sh
+sudo chmod +x STEP2.sh
+./STEP2.sh
+```
+
+## 3.3 LD Score Regression（STEP3.sh）
+
+```bash
+python ldsc.py \
+--rg ABCD.sumstats.gz,EFGH.sumstats.gz \
+--ref-ld-chr eur_w_ld_chr/ \
+--w-ld-chr eur_w_ld_chr/ \
+--out ABCD_EFGH
+```
+
+```bash
+sudo nano STEP3.sh
+sudo chmod +x STEP3.sh
+./STEP3.sh
+```
 ---
