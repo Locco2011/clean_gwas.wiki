@@ -119,6 +119,8 @@ sudo chmod +x STEP3.sh
 # SNP_LIST_PATH="/path/to/your/ldsc/eur_w_ld_chr/w_hm3.snplist"
 # RAW_DATA_DIR="./raw"
 # OUTPUT_DIR="./format_ldsc"
+sudo apt-get update
+sudo apt-get install parallel
 sudo nano STEP4.sh
 sudo chmod +x STEP4.sh
 ./STEP4.sh
