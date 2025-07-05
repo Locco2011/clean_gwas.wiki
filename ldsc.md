@@ -125,4 +125,20 @@ sudo nano STEP4.sh
 sudo chmod +x STEP4.sh
 ./STEP4.sh
 ```
+
+## 3.5 循环Heritability and the LD Score Regression Intercept（STEP5.sh）
+
+```bash
+# mkdir h2
+# PY_SCRIPT_PATH="/home/cgl/ldsc/ldsc.py"
+# REF_LD_DIR="/home/cgl/ldsc/eur_w_ld_chr"
+# RAW_DATA_DIR="./format_ldsc"
+# OUTPUT_BASE_DIR="./h2"
+sudo apt-get update
+sudo apt-get install parallel
+sudo nano STEP5.sh
+sudo chmod +x STEP5.sh
+./STEP4.sh
+```
+
 ---
