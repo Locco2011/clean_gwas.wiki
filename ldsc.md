@@ -2,7 +2,7 @@
 # 目录
 - [1 概念](#1-概念)
 - [2 系统及环境要求、安装配置及参考文件下载](#2-系统及环境要求、安装配置及参考文件下载)
-- [3 常规使用方法及数据解读](#3-常规使用方法及数据解读)
+- [3 常规使用方法](#3-常规使用方法)
 
 # 1 概念 
 
@@ -56,7 +56,7 @@ conda activate ldsc
 
 > `w_hm3.snplist`: [w_hm3.snplist](https://pan.baidu.com/s/1Bx6Eh26jcEUyrHTlsBtQ0A?pwd=jzn8) 
 ---
-# 3 常规使用方法及数据解读
+# 3 常规使用方法
 
 ## 3.1 ldsc文件标准格式.sumstats.gz（STEP1.sh）
 
