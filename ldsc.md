@@ -145,6 +145,7 @@ sudo chmod +x STEP5.sh
 ## 3.6 循环LD Score Regression（STEP6.sh）
 
 ```bash
+# 所有性状相互rg，例如有4个，那就是4*4=16次
 # mkdir rg
 # LDSC_PY_PATH="/path/to/your/ldsc/ldsc.py"            
 # REF_LD_PATH="/path/to/your/ldsc/eur_w_ld_chr/"      
@@ -155,6 +156,21 @@ sudo apt-get install parallel
 sudo nano STEP6.sh
 sudo chmod +x STEP6.sh
 ./STEP6.sh
+```
+
+## 3.7 循环LD Score Regression（STEP7.sh）
+
+```bash
+# 固定性状与其他性状进行rg
+# FIXED_TRAIT_FILE="/path/to/your/fixed_trait.sumstats.gz" # 固定性状文件
+# LDSC_PY_PATH="/path/to/your/ldsc/ldsc.py"                # ldsc.py 脚本的绝对或相对路径
+# REF_LD_PATH="/path/to/your/ldsc/eur_w_ld_chr/"           # LD参考文件和权重文件所在目录
+# INPUT_DIR="./format_ldsc"                                # 其他性状的输入文件目录
+# MAIN_OUTPUT_DIR="./results_rg"                           # 输出rg目录
+# mkdir results_rg                                         # 创建results_rg文件夹 
+sudo nano STEP7.sh
+sudo chmod +x STEP7.sh
+./STEP7.sh
 ```
 
 ---
