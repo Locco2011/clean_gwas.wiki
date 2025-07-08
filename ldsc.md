@@ -142,7 +142,7 @@ sudo chmod +x STEP5.sh
 ./STEP5.sh
 ```
 
-## 3.6 循环LD Score Regression（STEP6.sh）
+## 3.6 循环LD Score Regression，两两配对（STEP6.sh）
 
 ```bash
 # 所有性状相互rg，例如有4个，那就是4*4=16次
@@ -158,7 +158,7 @@ sudo chmod +x STEP6.sh
 ./STEP6.sh
 ```
 
-## 3.7 循环LD Score Regression（STEP7.sh）
+## 3.7 循环LD Score Regression，一对配对多（STEP7.sh）
 
 ```bash
 # 固定性状与其他性状进行rg
