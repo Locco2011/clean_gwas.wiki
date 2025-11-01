@@ -6,11 +6,9 @@
 
 # 1 概念 
 
-LDSC 是 “Linkage Disequilibrium Score Regression” 的缩写，是一种遗传统计方法，最初由 Bulik-Sullivan 等人（2015）提出，用于从 GWAS（全基因组关联研究）总结统计数据中估计： 
+FOCUS（Fine-mapping Of CaUsal gene Sets） 是一种统计方法与软件，用于在转录组关联研究（TWAS）结果中，对与复杂性状或疾病相关的基因信号进行精细定位（fine-mapping），以识别出最可能具有因果作用（causal effect） 的基因集合。
 
-SNP遗传率（SNP heritability）：即表型中有多少变异可以由全基因组的 SNPs 解释。 
-
-遗传相关性（genetic correlation）：衡量两种性状是否共享遗传基础。 
+MA-FOCUS（Multi-Ancestry FOCUS） 是对原版 FOCUS 的扩展，能够同时利用来自不同祖源（ancestry）的 GWAS/TWAS 数据，提高在多种族背景下识别共同或特异性因果基因的能力。
 
 **使用此方法，请引用**
 
