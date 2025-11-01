@@ -23,15 +23,11 @@ MA-FOCUS（Multi-Ancestry FOCUS） 是对原版 FOCUS 的扩展，能够同时�
 
 `系统要求:`**Ubuntu-20.04** 
 
-`环境要求:`**Python 3.10.18**
+`环境要求:`**Python 3.8**
 
 ## 2.2 安装配置
 
-> `官方`: [ldsc](https://github.com/bulik/ldsc) 
-
-> `升级版`: [ldsc](https://github.com/belowlab/ldsc/tree/2-to-3) 
-
-> `压缩安装包`: [压缩安装包](https://pan.baidu.com/s/1NWSRjvT55CXR5QQPYQgjFA?pwd=4xzw) 
+> `官方`: [ma-focus](https://github.com/mancusolab/ma-focus) 
 
 ```bash
 unzip ldsc.zip
