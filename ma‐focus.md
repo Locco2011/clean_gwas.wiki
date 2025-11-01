@@ -38,9 +38,10 @@ pip install .
 ```
 ## 2.3 参考文件下载
 
-> `eur_w_ld_chr`: [eur_w_ld_chr](https://pan.baidu.com/s/1-OsjlnZAZ4Mh5cCpaqlWug?pwd=ge5v) 
+> `1000G_EUR_Phase3_plink`: [1000G_EUR_Phase3_plink](https://pan.baidu.com/s/1jhhxq_mZlB3EFphTJKdRkQ?pwd=35u6) 
 
-> `w_hm3.snplist`: [w_hm3.snplist](https://pan.baidu.com/s/1Bx6Eh26jcEUyrHTlsBtQ0A?pwd=jzn8) 
+> `focus.db`: [focus.db](https://pan.baidu.com/s/1BuhEhXvlG1h8jdNFEzCt-A?pwd=sw9n) 
+
 ---
 # 3 常规使用方法
 
