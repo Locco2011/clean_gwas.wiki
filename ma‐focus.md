@@ -30,15 +30,11 @@ MA-FOCUS（Multi-Ancestry FOCUS） 是对原版 FOCUS 的扩展，能够同时�
 > `官方`: [ma-focus](https://github.com/mancusolab/ma-focus) 
 
 ```bash
-unzip ldsc.zip
-sudo rm -rf ldsc.zip
-cd 
-mv -f ~/ldsc/ .
-cd ldsc
-conda env create --file environment.yml
-conda activate ldsc
-./ldsc.py -h
-./munge_sumstats.py -h
+conda create -n ma-focus python=3.8
+conda activate ma-focus
+git clone https://github.com/mancusolab/ma-focus.git
+cd ma-focus
+pip install .
 ```
 ## 2.3 参考文件下载
 
