@@ -14,15 +14,10 @@ SNP遗传率（SNP heritability）：即表型中有多少变异可以由全基�
 
 **使用此方法，请引用**
 
-> `参考文章1`[LD Score regression distinguishes confounding from polygenicity in genome-wide association studies](https://pubmed.ncbi.nlm.nih.gov/25642630/) 
+> `参考文章1`[Probabilistic fine-mapping of transcriptome-wide association studies](https://pubmed.ncbi.nlm.nih.gov/30926970/) 
 
-> `参考文章2`[An atlas of genetic correlations across human diseases and traits](https://pubmed.ncbi.nlm.nih.gov/26414676/) 
+> `参考文章2`[Multi-ancestry fine-mapping improves precision to identify causal genes in transcriptome-wide association studies](https://pubmed.ncbi.nlm.nih.gov/35931050/) 
 
-> `参考文章3`[Partitioning heritability by functional annotation using genome-wide association summary statistics](https://pubmed.ncbi.nlm.nih.gov/26414678/) 
-
-> `参考文章4`[Linkage disequilibrium-dependent architecture of human complex traits shows action of negative selection](https://pubmed.ncbi.nlm.nih.gov/28892061/) 
-
-> `参考文章5`[LD Hub: a centralized database and web interface to perform LD score regression that maximizes the potential of summary level GWAS data for SNP heritability and genetic correlation analysis](https://pubmed.ncbi.nlm.nih.gov/27663502/)
 ---
 # 2 系统及环境要求、安装配置及参考文件下载
 
