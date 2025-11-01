@@ -45,17 +45,13 @@ pip install .
 ---
 # 3 常规使用方法
 
-## 3.1 ldsc文件标准格式.sumstats.gz（STEP1.sh）
+## 3.1 focus文件标准格式.sumstats.gz
 
 **请使用hg37的GWAS，如果为hg38的gwas，请先转化为hg37**
 
 ```bash
 # 数据已通过clean预处理为标准格式
-python munge_sumstats.py \
---sumstats ABCD.txt \
---N-col N \
---out ABCD \
---merge-alleles w_hm3.snplist
+focus munge GWAS.txt --output GWAS
 ```
 
 ```bash
