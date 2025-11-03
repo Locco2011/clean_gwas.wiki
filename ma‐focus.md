@@ -30,6 +30,7 @@ MA-FOCUS（Multi-Ancestry FOCUS） 是对原版 FOCUS 的扩展，能够同时�
 > `官方`: [ma-focus](https://github.com/mancusolab/ma-focus) 
 
 ```bash
+#numpy==1.23.0
 conda create -n ma-focus python=3.8
 conda activate ma-focus
 git clone https://github.com/mancusolab/ma-focus.git
